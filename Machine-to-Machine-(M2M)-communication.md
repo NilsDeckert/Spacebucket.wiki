@@ -1,0 +1,1 @@
+To push the data collected by the Raspberry Pi Zero W (respectively the connected sensors) to the Raspberry Pi 2 where it gets processed I'm using [mqtt](http://mqtt.org/), since it is very lightweight and allows a fast transfer of text data, which is what pretty much exactly what I need.
