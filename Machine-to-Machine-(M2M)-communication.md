@@ -29,6 +29,7 @@ client.loop_forever()
 ```
 
 **Raspberry Pi Zero W:**
+
 *In this case it sends time and date every 10 seconds, as example for data that gets collected in determined intervals*
 
 ```Python
