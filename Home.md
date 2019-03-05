@@ -2,6 +2,6 @@ Welcome to wiki for my Spacebucket!
 
 Below you can see a few concept pictures for my fully automated spacebucket, a greenhouse in a very cramped growspace.
 
-![](https://imgur.com/yBW460L)
+[Imgur](https://i.imgur.com/yBW460L.png)
 
-![](https://imgur.com/yGtdX3k)
+[Imgur](https://i.imgur.com/yGtdX3k.png)
