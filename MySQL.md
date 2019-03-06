@@ -7,6 +7,7 @@ Time
 Collected Data *(in this example "randNumber")*
 
 ***
+*Note: The following code runs on the Raspberry Pi 2 which receives and processes the data sent by the Raspi Zero W*
 
 To upload the data into the table I am using "[MySQL Connector](https://dev.mysql.com/doc/connector-python/en/)"
 
