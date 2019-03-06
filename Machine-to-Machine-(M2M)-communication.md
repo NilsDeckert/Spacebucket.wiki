@@ -18,7 +18,7 @@ def on_connect(client, userdata, flags, rc):
 
 def on_message(client, userdata, msg):
         msg.payload = msg.payload.decode("utf-8")
-        print("(" + msg.topic + ") " + localtime +" "+ " " +str(msg.payload))
+        print("[" + msg.topic + "] " + localtime +" - " +str(msg.payload))
 
 client = mqtt.Client()
 client.on_connect = on_connect
@@ -52,9 +52,9 @@ while True:
 **This leads to the following output on the Raspberry Pi 2:**
 ```
 Connected with result code 0
-(test_channel) 2019-03-05 18:58:28  2019-03-05 19:59:04
-(test_channel) 2019-03-05 18:58:28  2019-03-05 19:59:04
-(test_channel) 2019-03-05 18:58:28  2019-03-05 19:59:14
-(test_channel) 2019-03-05 18:58:28  2019-03-05 19:59:24
-(test_channel) 2019-03-05 18:58:28  2019-03-05 19:59:34
+[test_channel] 2019-03-05 18:58:28 - 2019-03-05 19:59:04
+[test_channel] 2019-03-05 18:58:28 - 2019-03-05 19:59:04
+[test_channel] 2019-03-05 18:58:28 - 2019-03-05 19:59:14
+[test_channel] 2019-03-05 18:58:28 - 2019-03-05 19:59:24
+[test_channel] 2019-03-05 18:58:28 - 2019-03-05 19:59:34
 ```
