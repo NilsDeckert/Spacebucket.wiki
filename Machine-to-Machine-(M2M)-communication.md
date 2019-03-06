@@ -17,6 +17,7 @@ def on_connect(client, userdata, flags, rc):
         client.subscribe(MQTT_PATH)
 
 def on_message(client, userdata, msg):
+        msg.payload = msg.payload.decode("utf-8")
         print("(" + msg.topic + ") " + localtime +" "+ " " +str(msg.payload))
 
 client = mqtt.Client()
