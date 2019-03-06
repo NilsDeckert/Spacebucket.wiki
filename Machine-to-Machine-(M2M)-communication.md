@@ -28,7 +28,7 @@ client.connect(MQTT_SERVER, 1883, 60)
 client.loop_forever()
 ```
 
-**Raspberry Pi Zero W:**
+**Raspberry Pi Zero W (publisher):**
 
 *In this case it sends time and date every 10 seconds, as example for data that gets collected in determined intervals*
 
