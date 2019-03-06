@@ -28,7 +28,7 @@ mydb = mysql.connector.connect(
 )
 ```
 
-and to upload the data I received through mqtt (`msg.payload`, random Number to simulate sensor data):
+and to upload the data [I received through mqtt](https://github.com/NilsDeckert/Spacebucket/wiki/Machine-to-Machine-(M2M)-communication) (`msg.payload`, random Number to simulate sensor data):
 
 ```Python
 sql = "INSERT INTO test (Date, Time, randNumber) VALUES (%s, %s, %s)"   #Tabel: test; Columns: Date,Time,randNumber
