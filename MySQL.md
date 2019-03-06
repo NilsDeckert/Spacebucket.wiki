@@ -8,7 +8,7 @@ Collected Data *(in this example "randNumber")*
 
 ***
 
-To upload the data into the table I am using "MySQL Connector":
+To upload the data into the table I am using "[MySQL Connector](https://dev.mysql.com/doc/connector-python/en/)"
 
 ```bash
 ~$ python pip3 install mysql-connector
