@@ -1,4 +1,4 @@
-## Welcome to wiki for my Spacebucket!
+## Welcome to the wiki for my Spacebucket!
 
 ### Table of contents:
 
