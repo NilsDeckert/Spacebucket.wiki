@@ -1,6 +1,6 @@
 ## Welcome to wiki for my Spacebucket!
 
-### Table of content:
+### Table of contents:
 
 1. [Machine to Machine (M2M) communication](https://github.com/NilsDeckert/Spacebucket/wiki/Machine-to-Machine-(M2M)-communication)
 
