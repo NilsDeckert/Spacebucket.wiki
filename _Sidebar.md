@@ -1,7 +1,7 @@
 # Pages
 
-[Parts list](https://github.com/NilsDeckert/Spacebucket/wiki/Parts-list)
+**1.** [Parts list](https://github.com/NilsDeckert/Spacebucket/wiki/Parts-list)
 
-[Machine to Machine (M2M) communication](https://github.com/NilsDeckert/Spacebucket/wiki)
+**2.** [Machine to Machine (M2M) communication](https://github.com/NilsDeckert/Spacebucket/wiki)
 
-[MySQL](https://github.com/NilsDeckert/Spacebucket/wiki/MySQL)
+**3.** [MySQL](https://github.com/NilsDeckert/Spacebucket/wiki/MySQL)
