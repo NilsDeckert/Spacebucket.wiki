@@ -14,8 +14,6 @@ The current idea is, that a camera, temperature and humidity sensors (both soil 
 
 ![Imgur](https://i.imgur.com/WdDbJ79.jpg)
 
-![Imgur](https://i.imgur.com/yBW460L.png)
-
 ![Imgur](https://i.imgur.com/yGtdX3k.png)
 
 *(The caption under the wifi signal says "temperature, air humidity, soil humidity, pictures")*
