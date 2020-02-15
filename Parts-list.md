@@ -7,6 +7,8 @@ _Note: The links should take you to the mentioned product on your 'local' amazon
 
 * [Raspberry Pi Zero W](http://bit.ly/2H22pWz)
 
+* [Extension board "Gertboard"](https://amzn.to/2UThC4B) - optional, only used because I already had it
+
 * [KY-015 temperature + humidity sensor](http://bit.ly/2VcNq5U)
 
 * [Soil Humidity Detection Module](https://amzn.to/38sLnxm)
