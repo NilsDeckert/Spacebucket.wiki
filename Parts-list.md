@@ -1,7 +1,4 @@
-# The parts used for building the Spacebucket (so far)
-
-_Note: The links should take you to the mentioned product on your 'local' amazon store_
-
+# The parts used for building the Spacebucket
 
 * [Raspberry Pi 2](http://bit.ly/2VhwFXa) (I recommend using the [3rd Generation](http://bit.ly/2GVo4j4) instead)
 
