@@ -1,12 +1,12 @@
 # The parts used for building the Spacebucket
 
-* [Raspberry Pi 2](http://bit.ly/2VhwFXa) (I recommend using the [3rd Generation](http://bit.ly/2GVo4j4) instead)
+* [Raspberry Pi 2](https://amzn.to/3bHBkpW) (I recommend using the [3rd Generation](https://amzn.to/2HsC0Sd) instead)
 
-* [Raspberry Pi Zero W](http://bit.ly/2H22pWz)
+* [Raspberry Pi Zero W](https://amzn.to/3bD4TJn)
 
 * [Extension board "Gertboard"](https://amzn.to/2UThC4B) - optional, only used because I already had it
 
-* [KY-015 temperature + humidity sensor](http://bit.ly/2VcNq5U)
+* [KY-015 temperature + humidity sensor](https://amzn.to/2OVAGeS)
 
 * [Soil Humidity Detection Module](https://amzn.to/38sLnxm)
 
